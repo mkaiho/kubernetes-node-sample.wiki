@@ -1,5 +1,3 @@
-# kubernetes-node-sample
-
 ## start minikube
 
 ```sh
